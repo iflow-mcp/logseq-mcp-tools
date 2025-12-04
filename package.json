@@ -1,9 +1,12 @@
 {
-	"name": "logseq-mcp-tools",
+	"name": "@iflow-mcp/logseq-mcp-tools",
 	"version": "1.0.0",
 	"description": "Model Context Protocol server for Logseq knowledge graph integration",
 	"main": "index.ts",
 	"type": "module",
+	"bin": {
+		"logseq-mcp-tools": "index.ts"
+	},
 	"scripts": {
 		"start": "tsx index.ts",
 		"dev": "tsx watch index.ts",
